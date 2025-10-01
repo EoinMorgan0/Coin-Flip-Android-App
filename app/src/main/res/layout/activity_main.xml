@@ -8,44 +8,61 @@
 
     <Button
         android:id="@+id/btn1"
-        android:layout_width="118dp"
-        android:layout_height="79dp"
-        android:layout_marginBottom="188dp"
+        android:layout_width="120dp"
+        android:layout_height="80dp"
         android:text="Flip"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.631" />
 
     <ImageView
         android:id="@+id/coinH"
-        android:layout_width="265dp"
-        android:layout_height="439dp"
-        app:srcCompat="@drawable/pound_heads"
-        tools:layout_editor_absoluteX="73dp"
-        tools:layout_editor_absoluteY="43dp" />
+        android:layout_width="266dp"
+        android:layout_height="369dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.096"
+        app:srcCompat="@drawable/pound_heads" />
 
     <Button
         android:id="@+id/Head_btn"
-        android:layout_width="98dp"
-        android:layout_height="62dp"
+        android:layout_width="105dp"
+        android:layout_height="66dp"
         android:text="Head"
-        tools:layout_editor_absoluteX="30dp"
-        tools:layout_editor_absoluteY="614dp" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.13"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.837" />
 
     <Button
         android:id="@+id/Tails_btn"
-        android:layout_width="100dp"
-        android:layout_height="64dp"
+        android:layout_width="105dp"
+        android:layout_height="66dp"
         android:text="Tails"
-        tools:layout_editor_absoluteX="267dp"
-        tools:layout_editor_absoluteY="614dp" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.918"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.837" />
 
     <TextView
         android:id="@+id/score_txt"
-        android:layout_width="87dp"
-        android:layout_height="49dp"
+        android:layout_width="78dp"
+        android:layout_height="59dp"
         android:text="Default"
-        tools:layout_editor_absoluteX="153dp"
-        tools:layout_editor_absoluteY="669dp" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.938" />
 </androidx.constraintlayout.widget.ConstraintLayout>
